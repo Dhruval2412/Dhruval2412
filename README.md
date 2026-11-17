@@ -54,6 +54,7 @@
 <p>
   <code>Tableau</code>
   <code>PostgreSQL</code>
+  <code>sql</code>
 </p>
 
 <h3>03 / CURRENTLY LEARNING</h3>
