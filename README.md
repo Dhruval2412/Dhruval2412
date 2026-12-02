@@ -1,293 +1,122 @@
+&#x20;\<p align="center">   \<img src="./assets/github-banner.svg" alt="Dhruval Makwana - Data Intelligence" width="100%" /> \</p>
 
-<p align="center">
-  <img
-    src="./assets/github-banner.svg"
-    alt="Dhruval Makwana - Data Intelligence"
-    width="100%"
-  />
-</p>
+\<p>   \<img src="./assets/profile-subtitle.svg" alt="Data Analytics · SAP Engineering · Applied AI" width="100%" /> \</p>
 
-<p>
-  <img
-    src="./assets/profile-subtitle.svg"
-    alt="Data Analytics · SAP Engineering · Applied AI"
-    width="100%"
-  />
-</p>
+\<p align="left">
+&#x20; \<img src="./assets/about-me.svg" alt="01 / About Me" width="100%" />
+\</p>
 
-<p>
-  M.Sc. SAP Engineering & Analytics student at
-  <b>Hochschule Fresenius, Germany</b>.
-</p>
+M.Sc. SAP Engineering & Analytics student at **Hochschule Fresenius, Germany**.
 
-<p>
-  Software development background with an interest in
-  transforming business data into meaningful insights
-  through analytics, engineering and AI.
-</p>
-<p>
-  <code>Analytics</code>
-  <code>SAP</code>
-  <code>Data Engineering</code>
-  <code>Applied AI</code>
-</p>
+With a background in Computer Science and Software Development, I am interested in transforming business data into meaningful insights through analytics, engineering and applied AI.
 
-<p>
-  <img src="./assets/technical-arsenal.svg"
-       width="100%"
-       alt="Technical Arsenal - Technologies and Tools"/>
-</p>
+**Focus Areas**
 
-<h3>01 / PROGRAMMING & DEVELOPMENT</h3>
-
-<p>
-  <code>Java</code>
-  <code>Python</code>
-  <code>JavaScript</code>
-  <code>Spring Boot</code>
-  <code>React</code>
-  <code>Angular</code>
-</p>
-
-<h3>02 / DATA & VISUALIZATION</h3>
-
-<p>
-  <code>Tableau</code>
-  <code>PostgreSQL</code>
-  <code>sql</code>
-</p>
-
-<h3>03 / CURRENTLY LEARNING</h3>
-
-<p>
-  <code>SQL</code>
-  <code>Machine Learning</code>
-  <code>Docker</code>
-  <code>Data Pipelines</code>
-</p>
-
-
-<p align="center">
-  <img
-    src="./assets/github-banner.svg"
-    alt="Dhruval Makwana - Data Intelligence"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="./assets/profile-subtitle.svg"
-    alt="Data Analytics · SAP Engineering · Applied AI"
-    width="100%"
-  />
-</p>
-
-<h2 align="center">About Me</h2>
-
-<p align="center">
-  M.Sc. SAP Engineering & Analytics student at
-  <b>Hochschule Fresenius, Germany</b>.
-</p>
-
-<p align="center">
-  With a background in Computer Science and Software Development,
-  I am interested in transforming business data into meaningful
-  insights through data analytics, engineering and applied AI.
-</p>
-
-<p align="center">
-  <code>Data Analytics</code>
-  <code>SAP Engineering</code>
-  <code>Data Engineering</code>
-  <code>Applied AI</code>
-</p>
+`Data Analytics` `SAP` `Data Engineering` `Applied AI`
 
 ---
 
-<h2 align="center">Technical Arsenal</h2>
+\<p align="left">
+&#x20; \<img src="./assets/technical-arsenal-heading.svg" alt="02 / Technical Arsenal" width="100%" />
+\</p>
 
-<p align="center">
-  <img
-    src="./assets/technical-arsenal.svg"
-    width="100%"
-    alt="Technical Arsenal - Technologies and Tools"
-  />
-</p>
+**01 — Programming & Development**
 
-<h3>01 / PROGRAMMING & DEVELOPMENT</h3>
+`Java` `Python` `JavaScript` `Spring Boot` `React` `Angular` `Git`
 
-<p>
-  <code>Java</code>
-  <code>Python</code>
-  <code>JavaScript</code>
-  <code>Spring Boot</code>
-  <code>React</code>
-  <code>Angular</code>
-  <code>Git</code>
-</p>
+**02 — Data & Visualization**
 
-<h3>02 / DATA & VISUALIZATION</h3>
+`SQL` `MySQL` `PostgreSQL` `Tableau` `Microsoft Excel`
 
-<p>
-  <code>SQL</code>
-  <code>PostgreSQL</code>
-  <code>MySQL</code>
-  <code>Tableau</code>
-  <code>Microsoft Excel</code>
-</p>
+**03 — Enterprise Technologies**
 
-<h3>03 / ENTERPRISE TECHNOLOGIES</h3>
+`SAP` `Business Intelligence` `Microsoft Graph API`
 
-<p>
-  <code>SAP</code>
-  <code>SAP Analytics</code>
-  <code>Business Intelligence</code>
-  <code>Microsoft Graph API</code>
-</p>
+**04 — Currently Learning**
 
-<h3>04 / CURRENTLY LEARNING</h3>
-
-<p>
-  <code>Machine Learning</code>
-  <code>Docker</code>
-  <code>Data Pipelines</code>
-  <code>Advanced SQL</code>
-  <code>Applied AI</code>
-</p>
+`Advanced SQL` `Machine Learning` `Docker` `Data Pipelines` `Applied AI`
 
 ---
 
-<h2 align="center">Featured Projects</h2>
+\<p align="left">
+&#x20; \<img src="./assets/featured-projects.svg" alt="03 / Featured Projects" width="100%" />
+\</p>
 
-<h3>01 / Leipzig Demographic Analytics</h3>
+### 01. Leipzig Demographic Analytics
 
-<p>
-  An exploratory data analysis project investigating demographic
-  trends in Leipzig using public open-data.
-</p>
+An exploratory data analytics project investigating demographic trends in Leipzig using public open data.
 
-<ul>
-  <li>Analyzing population trends across years and age groups.</li>
-  <li>Performing data exploration and quality checks.</li>
-  <li>Using SQL window functions and aggregations.</li>
-  <li>Investigating population growth and demographic composition.</li>
-</ul>
+- Analyzing population trends across years and age groups.
+- Performing data exploration and quality checks.
+- Using SQL window functions and aggregations.
+- Investigating population growth and demographic composition.
 
-<p>
-  <code>MySQL 8</code>
-  <code>SQL</code>
-  <code>Tableau</code>
-  <code>Data Analytics</code>
-</p>
+**Tech Stack:** `MySQL 8` `SQL` `Tableau`
 
-<p>
-  <a href="https://github.com/Dhruval2412/SQL">
-    View Project →
-  </a>
-</p>
+[View Project →](https://github.com/Dhruval2412/SQL)
 
-<h3>02 / Probability Language Analysis</h3>
+### 02. Probability Language Analysis
 
-<p>
-  A Tableau visualization project exploring how probability-related
-  words such as "likely" are interpreted and communicated.
-</p>
+A Tableau visualization project exploring how probability-related words such as "likely" are interpreted and communicated.
 
-<ul>
-  <li>Exploring language and probability through data.</li>
-  <li>Designing interactive data visualizations.</li>
-  <li>Communicating analytical findings visually.</li>
-</ul>
+- Exploring language and probability through data.
+- Designing interactive data visualizations.
+- Communicating analytical findings visually.
 
-<p>
-  <code>Tableau</code>
-  <code>Data Visualization</code>
-  <code>Data Storytelling</code>
-</p>
+**Tech Stack:** `Tableau` `Data Visualization` `Data Storytelling`
 
-<p>
-  <a href="https://public.tableau.com/views/likely/Sheet1">
-    View Tableau Visualization →
-  </a>
-</p>
+[View Tableau Dashboard →](https://public.tableau.com/views/likely/Sheet1)
 
-<h3>03 / Document Management System</h3>
+### 03. Document Management System
 
-<p>
-  A document management application integrating Microsoft OneDrive
-  through the Microsoft Graph API.
-</p>
+A document management application integrating Microsoft OneDrive through the Microsoft Graph API.
 
-<ul>
-  <li>Backend development using Spring Boot.</li>
-  <li>Microsoft Graph API integration.</li>
-  <li>Document metadata management with PostgreSQL.</li>
-  <li>Frontend development with React.</li>
-</ul>
+- Backend development using Spring Boot.
+- Microsoft Graph API integration.
+- Document metadata management with PostgreSQL.
+- Frontend development using React.
 
-<p>
-  <code>Java</code>
-  <code>Spring Boot</code>
-  <code>React</code>
-  <code>PostgreSQL</code>
-  <code>Microsoft Graph API</code>
-</p>
+**Tech Stack:** `Java` `Spring Boot` `React` `PostgreSQL` `Microsoft Graph API`
 
 ---
 
-<h2 align="center">Currently Working On</h2>
+\<p align="left">
+&#x20; \<img src="./assets/currently-working-on.svg" alt="04 / Currently Working On" width="100%" />
+\</p>
 
-<ul>
-  <li>Building practical SQL and data analytics projects.</li>
-  <li>Improving data visualization and analytical storytelling.</li>
-  <li>Learning machine learning fundamentals.</li>
-  <li>Exploring data engineering and automated data pipelines.</li>
-  <li>Understanding SAP analytics and enterprise data systems.</li>
-  <li>Exploring practical applications of AI in business analytics.</li>
-</ul>
-
----
-
-<h2 align="center">Education</h2>
-
-<p>
-  <b>M.Sc. SAP Engineering & Analytics</b><br/>
-  Hochschule Fresenius, Germany
-</p>
-
-<p>
-  <b>B.Tech. Computer Science & Engineering</b><br/>
-  KIT's College of Engineering, India
-</p>
+- Building practical SQL and data analytics projects.
+- Improving data visualization and analytical storytelling.
+- Learning machine learning fundamentals.
+- Exploring data engineering and automated data pipelines.
+- Understanding SAP analytics and enterprise data systems.
+- Exploring practical applications of AI in business analytics.
 
 ---
 
-<h2 align="center">Areas of Interest</h2>
+\<p align="left">
+&#x20; \<img src="./assets/education.svg" alt="05 / Education" width="100%" />
+\</p>
 
-<p align="center">
-  <code>Business Intelligence</code>
-  <code>Data Analytics</code>
-  <code>Applied AI</code>
-  <code>Machine Learning</code>
-  <code>SAP S/4HANA</code>
-  <code>Data Engineering</code>
-</p>
+**M.Sc. — SAP Engineering & Analytics**
+
+Hochschule Fresenius, Germany
+
+**B.Tech. — Computer Science & Engineering**
+
+KIT's College of Engineering, India
 
 ---
 
-<h2 align="center">Let's Connect</h2>
+\<p align="left">   \<img src="./assets/areas-of-interest.svg" alt="06 / Areas of Interest" width="100%" /> \</p>
 
-<p align="center">
-  <a href="https://github.com/Dhruval2412">
-    GitHub
-  </a>
-  &nbsp; • &nbsp;
-  <a href="https://www.linkedin.com/in/dhruval-makwana/">
-    LinkedIn
-  </a>
-</p>
+`Business Intelligence` `Data Analytics` `Applied AI` `Machine Learning` `SAP S/4HANA` `Data Engineering`
 
-<p align="center">
-  <i>Building, learning and turning data into meaningful insights.</i>
-</p>
+---
+
+\<p align="left">
+&#x20; \<img src="./assets/lets-connect.svg" alt="07 / Let's Connect" width="100%" />
+\</p>
+
+\<p align="left">   \<a href="[https://github.com/Dhruval2412](https://github.com/Dhruval2412)">GitHub\</a>   \&nbsp; · \&nbsp;   \<a href="[https://www.linkedin.com/in/dhruval-makwana/](https://www.linkedin.com/in/dhruval-makwana/)">LinkedIn\</a> \</p>
+
+\<p>   \<i>Building, learning and turning data into meaningful insights.\</i> \</p>
