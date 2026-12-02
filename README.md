@@ -1,30 +1,47 @@
-&#x20;\<p align="center">   \<img src="./assets/github-banner.svg" alt="Dhruval Makwana - Data Intelligence" width="100%" /> \</p>
+<p align="center">
+  <img src="./assets/github-banner.svg"
+       alt="Dhruval Makwana - Data Intelligence"
+       width="100%" />
+</p>
 
-\<p>   \<img src="./assets/profile-subtitle.svg" alt="Data Analytics · SAP Engineering · Applied AI" width="100%" /> \</p>
+<p>
+  <img src="./assets/profile-subtitle.svg"
+       alt="Data Analytics · SAP Engineering · Applied AI"
+       width="100%" />
+</p>
 
-\<p align="left">
-&#x20; \<img src="./assets/about-me.svg" alt="01 / About Me" width="100%" />
-\</p>
+<p>
+  <img src="./assets/about-me.svg" alt="01 / About Me" width="100%" />
+</p>
 
-M.Sc. SAP Engineering & Analytics student at **Hochschule Fresenius, Germany**.
+M.Sc. SAP Engineering &amp; Analytics student at <strong>Hochschule Fresenius, Germany</strong>.
 
 With a background in Computer Science and Software Development, I am interested in transforming business data into meaningful insights through analytics, engineering and applied AI.
 
-**Focus Areas**
-
-`Data Analytics` `SAP` `Data Engineering` `Applied AI`
+<p>
+  <code>Data Analytics</code>
+  <code>SAP</code>
+  <code>Data Engineering</code>
+  <code>Applied AI</code>
+</p>
 
 ---
 
-\<p align="left">
-&#x20; \<img src="./assets/technical-arsenal-heading.svg" alt="02 / Technical Arsenal" width="100%" />
-\</p>
+<p>
+  <img src="./assets/technical-arsenal-heading.svg"
+       alt="02 / Technical Arsenal" width="100%" />
+</p>
 
-**01 — Programming & Development**
+<p>
+  <img src="./assets/technical-arsenal.svg"
+       alt="Technical Arsenal - Technologies and Tools" width="100%" />
+</p>
+
+**01 — Programming &amp; Development**
 
 `Java` `Python` `JavaScript` `Spring Boot` `React` `Angular` `Git`
 
-**02 — Data & Visualization**
+**02 — Data &amp; Visualization**
 
 `SQL` `MySQL` `PostgreSQL` `Tableau` `Microsoft Excel`
 
@@ -38,9 +55,10 @@ With a background in Computer Science and Software Development, I am interested 
 
 ---
 
-\<p align="left">
-&#x20; \<img src="./assets/featured-projects.svg" alt="03 / Featured Projects" width="100%" />
-\</p>
+<p>
+  <img src="./assets/featured-projects.svg"
+       alt="03 / Featured Projects" width="100%" />
+</p>
 
 ### 01. Leipzig Demographic Analytics
 
@@ -53,19 +71,19 @@ An exploratory data analytics project investigating demographic trends in Leipzi
 
 **Tech Stack:** `MySQL 8` `SQL` `Tableau`
 
-[View Project →](https://github.com/Dhruval2412/SQL)
+[View Project](https://github.com/Dhruval2412/SQL)
 
 ### 02. Probability Language Analysis
 
 A Tableau visualization project exploring how probability-related words such as "likely" are interpreted and communicated.
 
 - Exploring language and probability through data.
-- Designing interactive data visualizations.
+- Designing data visualizations.
 - Communicating analytical findings visually.
 
 **Tech Stack:** `Tableau` `Data Visualization` `Data Storytelling`
 
-[View Tableau Dashboard →](https://public.tableau.com/views/likely/Sheet1)
+[View Tableau Dashboard](https://public.tableau.com/views/likely/Sheet1)
 
 ### 03. Document Management System
 
@@ -80,9 +98,10 @@ A document management application integrating Microsoft OneDrive through the Mic
 
 ---
 
-\<p align="left">
-&#x20; \<img src="./assets/currently-working-on.svg" alt="04 / Currently Working On" width="100%" />
-\</p>
+<p>
+  <img src="./assets/currently-working-on.svg"
+       alt="04 / Currently Working On" width="100%" />
+</p>
 
 - Building practical SQL and data analytics projects.
 - Improving data visualization and analytical storytelling.
@@ -93,30 +112,41 @@ A document management application integrating Microsoft OneDrive through the Mic
 
 ---
 
-\<p align="left">
-&#x20; \<img src="./assets/education.svg" alt="05 / Education" width="100%" />
-\</p>
+<p>
+  <img src="./assets/education.svg"
+       alt="05 / Education" width="100%" />
+</p>
 
-**M.Sc. — SAP Engineering & Analytics**
+**M.Sc. — SAP Engineering &amp; Analytics**
 
 Hochschule Fresenius, Germany
 
-**B.Tech. — Computer Science & Engineering**
+**B.Tech. — Computer Science &amp; Engineering**
 
 KIT's College of Engineering, India
 
 ---
 
-\<p align="left">   \<img src="./assets/areas-of-interest.svg" alt="06 / Areas of Interest" width="100%" /> \</p>
+<p>
+  <img src="./assets/areas-of-interest.svg"
+       alt="06 / Areas of Interest" width="100%" />
+</p>
 
 `Business Intelligence` `Data Analytics` `Applied AI` `Machine Learning` `SAP S/4HANA` `Data Engineering`
 
 ---
 
-\<p align="left">
-&#x20; \<img src="./assets/lets-connect.svg" alt="07 / Let's Connect" width="100%" />
-\</p>
+<p>
+  <img src="./assets/lets-connect.svg"
+       alt="07 / Let's Connect" width="100%" />
+</p>
 
-\<p align="left">   \<a href="[https://github.com/Dhruval2412](https://github.com/Dhruval2412)">GitHub\</a>   \&nbsp; · \&nbsp;   \<a href="[https://www.linkedin.com/in/dhruval-makwana/](https://www.linkedin.com/in/dhruval-makwana/)">LinkedIn\</a> \</p>
+<p>
+  <a href="https://github.com/Dhruval2412">GitHub</a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/dhruval-makwana/">LinkedIn</a>
+</p>
 
-\<p>   \<i>Building, learning and turning data into meaningful insights.\</i> \</p>
+<p>
+  <em>Building, learning and turning data into meaningful insights.</em>
+</p>
